@@ -1,0 +1,9 @@
+# AI Review Analyzer - pip install -r requirements.txt
+# Versions match the course environment (lab07 requirements.txt).
+openai==2.29.0          # OpenAI SDK, used with Groq's OpenAI-compatible endpoint
+streamlit==1.55.0       # web frontend
+python-dotenv==1.2.2    # reads GROQ_API_KEY from .env
+pydantic==2.12.5        # validates the structured (JSON) LLM outputs
+pandas                  # data handling (installed with streamlit anyway)
+scikit-learn==1.7.2     # TF-IDF + K-Means baseline
+numpy==2.2.6
