@@ -13,8 +13,6 @@ report for a chosen audience and drafts public replies to unhappy customers.
 
 ## AI used
 
-**In the app**
-
 | What | Details |
 |---|---|
 | API provider | [Groq](https://console.groq.com) (OpenAI-compatible endpoint, called through the `openai` Python SDK) |
@@ -23,12 +21,6 @@ report for a chosen audience and drafts public replies to unhappy customers.
 | Prompt techniques | role prompting, few-shot, chain-of-thought, zero-shot, JSON output, self-repair, grounding, constraints |
 | Parameters | temperature, max_tokens, top_p, reasoning effort (set per step) |
 | Classical ML (for comparison) | TF-IDF + K-Means (scikit-learn) |
-
-**While building it**
-
-I used an AI coding assistant (Claude) to help write, debug and document the code.
-I designed the project, tested every part with the real API, ran the Prompt Lab
-experiments and checked the results myself.
 
 ---
 
