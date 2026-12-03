@@ -163,8 +163,6 @@ review_analyzer/
 ├── prompts.py          every prompt template, labelled by technique
 ├── llm.py              API client: parameters, retries, error mapping, JSON validation
 ├── sample_reviews.csv  30 fictional earbud reviews (EN / HU / DE, includes sarcasm)
-├── docs/AI_Review_Analyzer_Documentation.pdf            project documentation (short, 4 pages)
-├── docs/AI_Review_Analyzer_Documentation_detailed.pdf   detailed documentation (13 pages)
 ├── requirements.txt
 └── .env.example
 ```

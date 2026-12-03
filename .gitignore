@@ -5,3 +5,4 @@ __pycache__/
 .idea/
 .DS_Store
 docs/presentation_script.md
+docs/*.pdf
